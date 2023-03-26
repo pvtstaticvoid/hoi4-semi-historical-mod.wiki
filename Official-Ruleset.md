@@ -20,9 +20,21 @@
 
 * None right now
 
-**Volunteers & Lend Lease:**
+**Volunteers & Lend Lease**
+  
+  * Belligerent countries are those directly involved in the war effort, and fall into one of four factions. The Western Allies and the Comintern together form the Allies bloc, while the European Axis and the GEACPS together form the Axis bloc. Countries must actively support their own bloc and oppose the enemy bloc. Primary countries with no human controller should be annexed into a suitable player-controlled country in their faction.
+    * Western Allies
+      * The United Kingdom, Canada, the British Raj, Australia, New Zealand, South Africa, and the United States.
+    * European Axis
+      * Germany, Italy, Hungary, Romania, and Bulgaria.
+    * Comintern
+      * The Soviet Union.
+    * GEACPS
+      * Japan, Manchukuo, and Siam.
+    * Non-Aligned
+      * Spain, Portugal
 
-
+  * Volunteer countries are those indirectly involved in the war effort. They may only join wars against AI volunteer countries. Belligerent countries may not join wars against volunteer countries. Volunteer countries may only support either the Western Allies or the European Axis through volunteers, lend lease, and licenses. Volunteer countries may not join belligerent factions, except temporarily in the case of completing certain focuses.
 
 * **<span style="text-decoration:underline;">Game Starting Volunteer Nations:</span>** (can’t directly attack or be attacked by non volunteer players / Can only sends volunteers )
     * Turkey, Iraq, Iran, Afghanistan, Saudi Arabia, Spain, Portugal
