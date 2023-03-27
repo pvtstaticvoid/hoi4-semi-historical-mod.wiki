@@ -71,7 +71,7 @@
 **Air:**
 
   * Logistics bombing is not allowed.
-  * Prioritizing synthetic refineries for strategic bombing is not allowed.
+  * Prioritizing synthetic refineries and/or railways for strategic bombing is not allowed.
   * Prior to June 1940, strategic bombing must prioritize targets other than civilian factories, military factories, and dockyards.
   * Air wings performing strategic bombing, naval strikes, or port strikes that are intercepted must remain on that mission for at least 7 days after the first interception.
   * Air missions may not be performed from neutral airports.
