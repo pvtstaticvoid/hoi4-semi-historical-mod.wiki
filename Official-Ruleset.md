@@ -11,12 +11,12 @@
 
   * **Belligerent countries** are those directly involved in the war effort, and fall into one of four factions.
 
-    * Western Allies: The United Kingdom, Canada, the British Raj, Australia, New Zealand, South Africa, and the United States.
+    * Western Allies: The United Kingdom, Canada, the British Raj, Australia, New Zealand, South Africa, Dutch East Indies, Ireland and the United States.
     * European Axis: Germany, Italy, Hungary, Romania, and Bulgaria.
     * Comintern: The Soviet Union.
     * GEACPS: Japan, Manchukuo, and Siam.
 
-  * The Western Allies and the Comintern together form the Allies bloc, while the European Axis and the GEACPS together form the Axis bloc. Countries must actively support their own bloc and oppose the enemy bloc. Belligerent countries with no human controller should be annexed into a suitable player-controlled country in their faction. Belligerent countries may not join wars against volunteer countries. Belligerent countries must stay on their historical paths.
+  * The Western Allies and the Comintern together form the Allies bloc, while the European Axis and the GEACPS together form the Axis bloc. Countries must actively support their own bloc and oppose the enemy bloc. Belligerent countries with no human controller should be annexed into a suitable player-controlled country in their faction (with the exception of Indonesia). Belligerent countries may not join wars against volunteer countries. Belligerent countries must stay on their historical paths.
 
   * **Volunteer countries** are those indirectly involved in the war effort.
   
@@ -65,7 +65,7 @@
 
   * Units 3 tiles or closer to an enemy frontline may not be deleted. Units on a port may always be deleted.
   * Tanks may not position on port, except to push enemy divisions or when the port is on an enemy frontline.
-  * If a division contains a batallion that requires fuel, all batallions in that division must require fuel.
+  * Tank battalions may only accompany mechanized, motorized, or amtracs.
   * Divisions must have a post-doctrine combat width of at least 20.
 
 **Air:**
